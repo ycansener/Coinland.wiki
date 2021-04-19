@@ -1,1 +1,1 @@
-Welcome to the Coinland wiki!!!
+Welcome to the Coinland wiki!
